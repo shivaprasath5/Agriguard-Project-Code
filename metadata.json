@@ -1,0 +1,9 @@
+
+{
+  "name": "AgriGuard: Leaf Disease Detection Dashboard",
+  "description": "A sophisticated agricultural tool for detecting leaf diseases using Gemini AI, featuring real-time diagnostics, local help center discovery, and expert consultation logs.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
